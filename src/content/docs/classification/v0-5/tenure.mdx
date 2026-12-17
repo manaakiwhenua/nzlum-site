@@ -1,70 +1,108 @@
 ---
 title: Land Tenure
-description: Attributes describing how land is held, its legal status, who holds it, and how it is divided into titles
+description: Recording how land is held, its legal status, who holds it, and how it is divided into titles
 ---
 
-How land is held, by what legal status, by whom, and how it is divided into titles are important considerations for how land may be used or managed. They are auxiliary to the land-use classes, and are recorded as separate atomic attributes rather than as one "tenure" value. All of them are recorded whatever the land-use class.
+import { Aside } from '@astrojs/starlight/components';
 
-Please see: [LINZ: Tenure review](https://www.linz.govt.nz/our-work/crown-property-management/pastoral-land/tenure-review)
+How land is held, its legal status, who holds it and how it is divided into titles all affect how it can be used or managed, and how likely its use is to change. NZLUM records each of these in its own attribute, for every property whatever its land-use class:
 
-### `land_estate`
+| Attribute | Records |
+| --- | --- |
+| `land_estate` | How the land is held: freehold, leasehold, unit title and so on |
+| `land_status` | The land's legal status, such as Māori freehold land or Crown land |
+| `land_holder` | The type of person or body that holds or administers the land |
+| Title structure | How the land is divided into titles and rating units, as numbers and dates |
 
-How land is held: the estates in land registered under the Land Transfer Act 2017. The attribute is a sorted set, because land can carry more than one estate, such as a freehold with a leasehold over it. Terms run from general to specific (`leasehold`, `leasehold crown`, `leasehold crown pastoral`), and include `freehold`, `life estate`, the Crown lease types, stratum estates (unit titles), and `untitled` for land with no Record of Title.
+<Aside type="caution" title="Not an official record">
+NZLUM maps are not official records of parcels or titles. Boundaries and tenure information may have omissions because of the scale of mapping, and may contain errors. For official information, refer to the Record of Title and survey records held by Toitū Te Whenua Land Information New Zealand.
+</Aside>
 
-Composite arrangements are expressed by combining estate terms with the title structure attributes, not by terms of their own:
+## Land estate
+
+The estates in land registered under the Land Transfer Act 2017. Land can carry more than one estate, such as a freehold with a leasehold over it, so record every estate that applies, separated by commas: `freehold,leasehold`.
+
+| Estate | Meaning |
+| --- | --- |
+| `freehold` | Ownership in fee simple: the most complete form of ownership, without limit of time |
+| `life estate` | An estate that lasts for a person's lifetime, after which the land passes to someone else |
+| `leasehold` | Land held under a lease for a term; type of lease not known |
+| `leasehold crown` | A lease of Crown land; type of Crown lease not known |
+| `leasehold crown pastoral` | A Crown pastoral lease (Crown Pastoral Land Act 1998) |
+| `leasehold crown perpetual` | A lease in perpetuity of Crown land (Land Act 1948 or earlier) |
+| `leasehold crown renewable` | A renewable lease of Crown land (Land Act 1948) |
+| `stratum` | A unit title (Unit Titles Act 2010); type of base land not known |
+| `stratum freehold` | A unit title over freehold land |
+| `stratum leasehold` | A unit title over leasehold land |
+| `untitled` | Land with no Record of Title, and so no registered estate |
+
+Use the most specific estate you know: `leasehold crown pastoral` if you know it is a Crown pastoral lease, or `leasehold` if you only know it is leased.
+
+Common arrangements are recorded by combining estates with the title structure numbers below:
 
 | Arrangement | `land_estate` | `parcel_freehold_titles` | `parcel_leasehold_titles` |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Ordinary freehold | `freehold` | 1 | 0 |
 | Ground lease | `freehold,leasehold` | 1 | 1 |
 | Cross-lease (two flats) | `freehold,leasehold` | 2 | 2 |
-| Jointly owned access lot | `freehold` | > 1 | 0 |
+| Jointly owned access lot | `freehold` | more than 1 | 0 |
 | Unit title | `stratum freehold` | number of units | 0 |
 | Crown pastoral lease | `leasehold crown pastoral` | 0 | 1 |
 
-The term list is available as:
+## Land status
 
-- [Term list](/landuse/scheme/land_estates) (web page)
-- [RDF (Turtle)](/landuse/scheme/land_estates.ttl)
-- [Markdown, Excel and source RDF](https://github.com/manaakiwhenua/nzsluc/tree/main/classification-systems/nzlum) in the GitHub repository
+Te Ture Whenua Māori Act 1993 (section 129) gives all land in New Zealand one of six statuses. Record one.
 
-### `land_status`
+| Status | Meaning |
+| --- | --- |
+| `māori customary` | Land held by Māori in accordance with tikanga Māori |
+| `māori freehold` | Land whose beneficial ownership has been determined by the Māori Land Court by freehold order |
+| `general māori-owned` | General land owned by a Māori, or by a group most of whom are Māori |
+| `general` | Other land that has passed out of Crown ownership into fee simple |
+| `crown reserved for māori` | Crown land held by the Crown for the benefit of Māori |
+| `crown` | Land that has not passed out of Crown ownership |
 
-The legal status of the land. Te Ture Whenua Māori Act 1993, s 129, gives all land in New Zealand one of six statuses, which are the terms: `māori customary`, `māori freehold`, `general māori-owned`, `general`, `crown reserved for māori` and `crown`.
+Status is not the same as estate or holder. Māori freehold land is usually held in fee simple, so its estate is `freehold`. Land owned in fee simple by a council, a state-owned enterprise or a Crown entity company is `general` land, not Crown land. A reserve vested in the Crown is `crown` land even where a council administers it.
 
-Status is not the same as estate or holder. Māori freehold land is a status, and is usually held in fee simple (`land_estate` `freehold`). Land held in fee simple by a local authority, state-owned enterprise or Crown entity company has been alienated from the Crown, so it is General land. A reserve vested in the Crown is Crown land even where a council administers it.
+## Land holder
 
-The term list is available as:
+The type of person or body that holds or administers the land. Record every holder type that applies, separated by commas.
 
-- [Term list](/landuse/scheme/land_statuses) (web page)
-- [RDF (Turtle)](/landuse/scheme/land_statuses.ttl)
-- [Markdown, Excel and source RDF](https://github.com/manaakiwhenua/nzsluc/tree/main/classification-systems/nzlum) in the GitHub repository
+| Group | Holders |
+| --- | --- |
+| Crown | `crown`, `crown conservation`, `crown defence`, `crown department`, `crown linz` |
+| Local authorities and public bodies | `local authority`, `local authority regional`, `local authority territorial`, `state enterprise`, `crown entity`, `crown entity research` |
+| Māori collective holders | `iwi`, `māori trust or incorporation` |
+| Private | `private`, `private company`, `private individual` |
 
-### `land_holder`
+As with estates, use the most specific type you know: `local authority territorial` for a city or district council, or `local authority` if the type isn't known.
 
-The type of person or body that holds or administers the land, along a gradient from the Crown to private holders. The main groups are:
+<Aside type="caution" title="Types only">
+Record only the type of holder. The names of owners are personal information and must never be recorded.
+</Aside>
 
-- the Crown (e.g. `crown conservation`, `crown linz`, `crown defence`);
-- local authorities and public bodies (`local authority regional`, `local authority territorial`, `state enterprise`, `crown entity`);
-- Māori collective holders (`iwi`, `māori trust or incorporation`);
-- private holders (`private company`, `private individual`).
+## Title structure
 
-Only types are recorded. The names of owners are personal information and must never be recorded.
+These attributes describe how land is divided into separately held titles and rating units. Together they show fragmentation and subdivision whatever the land use.
 
-The term list is available as:
+| Attribute | Type | Example | Records |
+| --- | --- | --- | --- |
+| `title_area_ha` | number (hectares) | `0.0712` | Area of the parcels the title holds on its own. For land held in shares (cross-leases, unit titles, jointly owned access lots), the area of the shared parcel |
+| `parcel_freehold_titles` | integer | `1` | Number of titles holding the freehold of the parcel. More than one means the parcel is held in shares |
+| `parcel_leasehold_titles` | integer | `0` | Number of titles holding a leasehold over the parcel |
+| `rating_unit_area_ha` | number (hectares) | `12.0` | Land area of the rating unit, the property as valued in the District Valuation Roll |
+| `rating_unit_title_count` | integer | `2` | Number of titles in the rating unit. Several titles means the land is subdivided but held together |
+| `title_issued` | date range | `[1997-07-04,2018-09-10]` | Earliest to latest issue date of the freehold titles holding the land |
+| `parcel_plan_date` | date | `1997-03-12` | Date of the survey plan that created the parcel |
 
-- [Term list](/landuse/scheme/land_holders) (web page)
-- [RDF (Turtle)](/landuse/scheme/land_holders.ttl)
-- [Markdown, Excel and source RDF](https://github.com/manaakiwhenua/nzsluc/tree/main/classification-systems/nzlum) in the GitHub repository
+Titles are sometimes reissued, so `title_issued` gives the latest date by which the land had been divided, not necessarily when it was divided. `parcel_plan_date` is usually a better estimate of that.
 
-### Title structure
+Size classes, such as the land-fragmentation classes of 2–4, 4–8, 8–20 and 20–40 ha, are not recorded. Derive them from the areas when analysing or mapping.
 
-These attributes describe how land is divided into separately held titles. Together with the rating unit, they show fragmentation and subdivision whatever the land use. They are numbers and dates, not terms.
+## Downloads
 
-- `title_area_ha`: the area of the parcels that the title holds exclusively (with one freehold holder). For land held in shares (cross-leases, unit titles, jointly owned access lots), it is the area of the shared parcel.
-- `parcel_freehold_titles` and `parcel_leasehold_titles`: the number of titles holding the freehold of the parcel, and a leasehold over it. More than one freehold title means the parcel is held in shares.
-- `rating_unit_area_ha` and `rating_unit_title_count`: the land area of the rating unit, and the number of titles in it. A rating unit with several titles is subdivided but held together.
-- `title_issued`: the range of issue dates of the freehold titles holding the land. Titles are sometimes reissued, so this is the latest date by which the land had been divided, not necessarily the date it was divided.
-- `parcel_plan_date`: the date of the survey plan that created the parcel. This is usually a better estimate of when the land was divided.
-
-Size classes (for example the land-fragmentation classes of 2–4, 4–8, 8–20 and 20–40 ha) are not recorded. Derive them from the areas when analysing or styling.
+| Term list | Web page | RDF (Turtle) | Excel | Markdown |
+| --- | --- | --- | --- | --- |
+| Land estates | [View](/landuse/scheme/land_estates) | [TTL](/landuse/scheme/land_estates.ttl) | [XLSX](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_estates.xlsx) | [MD](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_estates.md) |
+| Land statuses | [View](/landuse/scheme/land_statuses) | [TTL](/landuse/scheme/land_statuses.ttl) | [XLSX](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_statuses.xlsx) | [MD](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_statuses.md) |
+| Land holders | [View](/landuse/scheme/land_holders) | [TTL](/landuse/scheme/land_holders.ttl) | [XLSX](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_holders.xlsx) | [MD](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/land_holders.md) |

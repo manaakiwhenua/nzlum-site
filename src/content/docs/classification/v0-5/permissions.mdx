@@ -1,20 +1,36 @@
 ---
 title: Permissions
-description: Activities allowed, restricted or prohibited by a permit, concession, reserve or registered interest
+description: Recording what may or may not be done on land under a permit, concession, reserve or registered interest
 ---
 
-A permission is an activity that is allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or other legal instrument. It is independent of the land use: a sheep farm may lie within a minerals exploration permit, and a national park may be an open hunting area. The distinction from the `manage` attribute is that a management practice records what the land manager *does*, whereas a permission records what *may* (or may not) be done, often by someone other than the land manager, whether or not it actually occurs.
+A permission records an activity that is allowed, restricted or prohibited on land by a permit, concession, reserve or other legal instrument, whether or not the activity actually takes place. It is often held by someone other than the land manager.
 
-Terms run from general to specific, as commodities do: a term's broader term, where it has one, is a prefix of its name, so a value can be generalised by dropping words (`minerals permit` where the permit type is unknown; `minerals permit exploration` where it is known). A family of related terms has a general term at its head; a term that is not part of a family, such as `esplanade strip`, stands alone. A general term names the kind of area or interest, not a grant: `hunting` is a hunting area of unknown type, and `hunting prohibited` is one of its narrower terms. Each term names the authoritative dataset it should be taken from. The initial list covers:
+Permissions are independent of land use. A sheep farm may lie within a minerals exploration permit, and a national park may be an open hunting area. They also differ from management practices: a management practice records what the land manager does, and a permission records what may (or may not) be done.
 
-- Hunting areas on public conservation land (Department of Conservation): `hunting` (type not known), `hunting open`, `hunting restricted`, `hunting prohibited`
-- Marine reserves and customary fisheries management areas (Department of Conservation; Fisheries New Zealand): `fishing` (type not known), `fishing no-take`, `fishing customary` (type not known), `fishing customary mātaitai`, `fishing customary taiāpure`. Only mapped no-take and customary areas are recorded; where fishing is generally allowed subject to a licence or season, nothing is recorded.
-- Crown minerals and petroleum permits under the Crown Minerals Act 1991 (New Zealand Petroleum and Minerals): `minerals permit prospecting`, `minerals permit exploration`, `minerals permit mining`, `petroleum permit exploration`, `petroleum permit mining`
-- Concessions on public conservation land under the Conservation Act 1987 (Department of Conservation): `concession`, `concession grazing`
-- Registered interests: instruments registered against a title that grant or restrict activities on land owned by another (LINZ title instruments, or spatial datasets where mapped): conservation covenants (`covenant conservation qeii`, `covenant conservation reserves`, `covenant conservation crown`, `covenant conservation kawenata`), land covenants (`covenant land`), forestry interests (`forestry` where the type is not known, `forestry right`, `forestry licence crown`), `profit a prendre`, `easement`, `easement public access`, `esplanade strip`, and land registered in the Emissions Trading Scheme (`emissions trading forest`). An interest with no mapped area applies to the whole title, at a coarser precision.
+NZLUM records permissions in the `permission` attribute.
 
-The term list is available as:
+## Permissions
 
-- [Term list](/landuse/scheme/permissions) (web page)
-- [RDF (Turtle)](/landuse/scheme/permissions.ttl)
-- [Markdown, Excel and source RDF](https://github.com/manaakiwhenua/nzsluc/tree/main/classification-systems/nzlum) in the GitHub repository
+| Group | Permissions | Source |
+| --- | --- | --- |
+| Hunting areas on public conservation land | `hunting`, `hunting open`, `hunting restricted`, `hunting prohibited` | Department of Conservation |
+| Fishing areas | `fishing`, `fishing no-take`, `fishing customary`, `fishing customary mātaitai`, `fishing customary taiāpure` | Department of Conservation (marine reserves); Fisheries New Zealand (customary fisheries management areas) |
+| Crown minerals and petroleum permits | `minerals permit`, `minerals permit prospecting`, `minerals permit exploration`, `minerals permit mining`, `petroleum permit`, `petroleum permit exploration`, `petroleum permit mining` | New Zealand Petroleum and Minerals |
+| Concessions on public conservation land | `concession`, `concession grazing` | Department of Conservation |
+| Registered interests | `covenant`, `covenant conservation`, `covenant conservation qeii`, `covenant conservation reserves`, `covenant conservation crown`, `covenant conservation kawenata`, `covenant land`, `forestry`, `forestry right`, `forestry licence crown`, `profit a prendre`, `easement`, `easement public access`, `esplanade strip`, `emissions trading forest` | Land Information New Zealand title instruments, or mapped datasets where available |
+
+Registered interests are instruments registered against a property's title that grant or restrict activities on land owned by someone else, such as a QEII open space covenant, a forestry right or a public access easement. The [permissions term list](/landuse/scheme/permissions) describes each permission and where its data comes from.
+
+## Recording permissions
+
+- **Use the most specific permission you know.** Each general permission covers the more specific ones that start with it. Record `minerals permit exploration` if you know the permit type, or `minerals permit` if you don't; record `hunting` for a hunting area of unknown type.
+- **Record every permission that applies.** List each one, separated by commas: `hunting open,minerals permit exploration`.
+- **Record only what is mapped or registered.** For fishing, record only no-take areas (such as marine reserves) and customary fisheries management areas; where fishing is generally allowed under a licence or season, record nothing. Use the fishing permissions together with the `water` attribute.
+- **A permission is not a land use.** Land actually being mined is classified as a mining land use, and land within the permit that isn't being mined keeps its own land use; the permit is recorded as a permission either way. Likewise, land grazed under a concession is classified by its use, with the concession recorded as a permission.
+- **Interests without a mapped area.** Some registered interests, such as land registered in the Emissions Trading Scheme, are not mapped. They apply to the whole title, so record them for every part of it.
+- **Leaving `permission` empty does not mean there are none.** It means none were recorded, or the land was not checked.
+
+## Downloads
+
+- [Permissions term list](/landuse/scheme/permissions) (web page), also as [RDF (Turtle)](/landuse/scheme/permissions.ttl)
+- [Excel spreadsheet](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/permissions.xlsx) and [Markdown table](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/permissions.md), in the NZLUM GitHub repository
