@@ -11,91 +11,55 @@
 <script type="application/ld+json">{
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:mung_bean",
-      "skos:notation": "mung bean"
-    },
-    {
-      "@id": "com:cowpea",
-      "skos:notation": "cowpea"
-    },
-    {
-      "@id": "com:vetches",
-      "skos:notation": "vetches"
-    },
-    {
-      "@id": "com:lentils",
-      "skos:notation": "lentils"
-    },
-    {
-      "@id": "com:pigeon_pea",
-      "skos:notation": "pigeon pea"
-    },
-    {
-      "@id": "com:field_beans",
-      "skos:notation": "field beans"
+      "@id": "com:azuki_bean",
+      "skos:notation": "azuki bean"
     },
     {
       "@id": "com:broad_beans",
       "skos:notation": "broad beans"
     },
     {
-      "@id": "com:azuki_bean",
-      "skos:notation": "azuki bean"
+      "@id": "com:chickpeas",
+      "skos:notation": "chickpeas"
+    },
+    {
+      "@id": "com:cowpea",
+      "skos:notation": "cowpea"
+    },
+    {
+      "@id": "com:field_beans",
+      "skos:notation": "field beans"
+    },
+    {
+      "@id": "com:field_peas",
+      "skos:notation": "field peas"
+    },
+    {
+      "@id": "com:lentils",
+      "skos:notation": "lentils"
     },
     {
       "@id": "com:lupins",
       "skos:notation": "lupins"
     },
     {
-      "@id": "com:pulses.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:pulses"
-      }
-    },
-    {
-      "@id": "com:pulses.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:pulses"
-      }
+      "@id": "com:mung_bean",
+      "skos:notation": "mung bean"
     },
     {
       "@id": "com:navy_bean",
       "skos:notation": "navy bean"
     },
     {
-      "@id": "com:pulses.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:pulses.ttl"
-        },
-        {
-          "@id": "com:pulses.jsonld"
-        },
-        {
-          "@id": "com:pulses.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "com:pulses.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:pulses"
-      }
+      "@id": "com:pigeon_pea",
+      "skos:notation": "pigeon pea"
     },
     {
       "@id": "com:pulses",
@@ -108,40 +72,40 @@
       },
       "skos:member": [
         {
-          "@id": "com:mung_bean"
-        },
-        {
-          "@id": "com:field_peas"
-        },
-        {
-          "@id": "com:field_beans"
-        },
-        {
-          "@id": "com:lupins"
-        },
-        {
           "@id": "com:azuki_bean"
-        },
-        {
-          "@id": "com:vetches"
-        },
-        {
-          "@id": "com:pigeon_pea"
-        },
-        {
-          "@id": "com:cowpea"
-        },
-        {
-          "@id": "com:chickpeas"
-        },
-        {
-          "@id": "com:navy_bean"
         },
         {
           "@id": "com:broad_beans"
         },
         {
+          "@id": "com:chickpeas"
+        },
+        {
+          "@id": "com:cowpea"
+        },
+        {
+          "@id": "com:field_beans"
+        },
+        {
+          "@id": "com:field_peas"
+        },
+        {
           "@id": "com:lentils"
+        },
+        {
+          "@id": "com:lupins"
+        },
+        {
+          "@id": "com:mung_bean"
+        },
+        {
+          "@id": "com:navy_bean"
+        },
+        {
+          "@id": "com:pigeon_pea"
+        },
+        {
+          "@id": "com:vetches"
         }
       ],
       "skos:prefLabel": {
@@ -150,19 +114,55 @@
       }
     },
     {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
+      "@id": "com:pulses.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:pulses.jsonld"
+        },
+        {
+          "@id": "com:pulses.rdf"
+        },
+        {
+          "@id": "com:pulses.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:pulses.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:pulses"
       }
     },
     {
-      "@id": "com:chickpeas",
-      "skos:notation": "chickpeas"
+      "@id": "com:pulses.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:pulses"
+      }
     },
     {
-      "@id": "com:field_peas",
-      "skos:notation": "field peas"
+      "@id": "com:pulses.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:pulses"
+      }
+    },
+    {
+      "@id": "com:vetches",
+      "skos:notation": "vetches"
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM commodities"
+      }
     }
   ]
 }

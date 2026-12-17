@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -12,21 +12,21 @@ luc:rehabilitating_land skos:notation "1.4.1" ;
     skos:prefLabel "Rehabilitating land"@en .
 
 luc:unused_and_transitioning.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:unused_and_transitioning.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:unused_and_transitioning.jsonld,
         luc:unused_and_transitioning.rdf,
         luc:unused_and_transitioning.ttl .
 
 luc:unused_and_transitioning.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:unused_and_transitioning .
 
 luc:unused_and_transitioning.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:unused_and_transitioning .
 
 luc:unused_and_transitioning.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:unused_and_transitioning .
 
 luc:unused_land skos:notation "1.4.2" ;
@@ -36,7 +36,8 @@ luc:unused_and_transitioning a skos:Concept ;
     skos:broader luc:conservation ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36> ;
     skos:definition "Land unused for rural production and urban development, without particular conservation instruments, and without any apparent built structure; or land that is transitioning towards a vacant and considerably natural state."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:rehabilitating_land,
         luc:unused_land ;
     skos:notation "1.4.0" ;

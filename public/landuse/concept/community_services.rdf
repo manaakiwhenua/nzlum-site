@@ -1,43 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
+    <skos:broader>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
+        <skos:notation>3.2.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Public recreation and services</skos:prefLabel>
+      </rdf:Description>
+    </skos:broader>
+    <skos:definition xml:lang="en">Land used for providing essential services and facilities to support the local community.</skos:definition>
+    <skos:example xml:lang="en">Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.2.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+    <lu:colour>#E09962</lu:colour>
+  </skos:Concept>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.jsonld">
-    <foaf:primaryTopic>
-      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
-        <skos:example xml:lang="en">Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.</skos:example>
-        <skos:definition xml:lang="en">Land used for providing essential services and facilities to support the local community.</skos:definition>
-        <skos:notation>3.2.3</skos:notation>
-        <lu:colour>#E09962</lu:colour>
-        <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
-        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
-        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.html"/>
-      </skos:Concept>
-    </foaf:primaryTopic>
-    <dcterms:format>application/ld+json</dcterms:format>
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.rdf">
+    <dct:format>application/rdf+xml</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
-    <dcterms:format>application/rdf+xml</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.ttl">
+    <dct:format>text/turtle</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
-    <dcterms:format>text/turtle</dcterms:format>
-  </foaf:Document>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
-    <skos:prefLabel xml:lang="en">Public recreation and services</skos:prefLabel>
-    <skos:notation>3.2.0</skos:notation>
-  </rdf:Description>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.ttl"/>
-    <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.jsonld"/>
-    <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services.rdf"/>
   </foaf:Document>
 </rdf:RDF>

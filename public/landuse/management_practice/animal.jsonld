@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "mgmt": "https://nzlum.landcareresearch.co.nz/landuse/management_practice/",
@@ -8,40 +8,8 @@
   },
   "@graph": [
     {
-      "@id": "mgmt:animal.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "mgmt:animal"
-      }
-    },
-    {
-      "@id": "mgmt:animal.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "mgmt:animal"
-      }
-    },
-    {
-      "@id": "mgmt:free_range",
-      "skos:notation": "free range"
-    },
-    {
-      "@id": "mgmt:milking_rotary",
-      "skos:notation": "milking rotary"
-    },
-    {
-      "@id": "mgmt:milking_herringbone",
-      "skos:notation": "milking herringbone"
-    },
-    {
-      "@id": "mgmt:milking_walk_through",
-      "skos:notation": "milking walk through "
-    },
-    {
       "@id": "lus:management_practices",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM management practices"
       }
@@ -57,25 +25,25 @@
       },
       "skos:member": [
         {
-          "@id": "mgmt:milking_walk_through"
-        },
-        {
-          "@id": "mgmt:free_range"
+          "@id": "mgmt:barn_laid"
         },
         {
           "@id": "mgmt:caged"
         },
         {
+          "@id": "mgmt:free_range"
+        },
+        {
           "@id": "mgmt:milking_hand"
+        },
+        {
+          "@id": "mgmt:milking_herringbone"
         },
         {
           "@id": "mgmt:milking_rotary"
         },
         {
-          "@id": "mgmt:barn_laid"
-        },
-        {
-          "@id": "mgmt:milking_herringbone"
+          "@id": "mgmt:milking_walk_through"
         }
       ],
       "skos:prefLabel": {
@@ -84,40 +52,72 @@
       }
     },
     {
-      "@id": "mgmt:milking_hand",
-      "skos:notation": "milking hand"
+      "@id": "mgmt:animal.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "mgmt:animal.jsonld"
+        },
+        {
+          "@id": "mgmt:animal.rdf"
+        },
+        {
+          "@id": "mgmt:animal.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "mgmt:animal.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "mgmt:animal"
+      }
     },
     {
       "@id": "mgmt:animal.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "mgmt:animal"
       }
+    },
+    {
+      "@id": "mgmt:animal.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "mgmt:animal"
+      }
+    },
+    {
+      "@id": "mgmt:barn_laid",
+      "skos:notation": "barn laid"
     },
     {
       "@id": "mgmt:caged",
       "skos:notation": "caged"
     },
     {
-      "@id": "mgmt:animal.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "mgmt:animal.ttl"
-        },
-        {
-          "@id": "mgmt:animal.jsonld"
-        },
-        {
-          "@id": "mgmt:animal.rdf"
-        }
-      ]
+      "@id": "mgmt:free_range",
+      "skos:notation": "free range"
     },
     {
-      "@id": "mgmt:barn_laid",
-      "skos:notation": "barn laid"
+      "@id": "mgmt:milking_hand",
+      "skos:notation": "milking hand"
+    },
+    {
+      "@id": "mgmt:milking_herringbone",
+      "skos:notation": "milking herringbone"
+    },
+    {
+      "@id": "mgmt:milking_rotary",
+      "skos:notation": "milking rotary"
+    },
+    {
+      "@id": "mgmt:milking_walk_through",
+      "skos:notation": "milking walk through "
     }
   ]
 }

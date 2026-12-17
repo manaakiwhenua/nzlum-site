@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/concessions">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:created>
+        <dct:title xml:lang="en">NZLUM permissions</dct:title>
+        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.html"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/concession">
+        <skos:definition xml:lang="en">A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>concession</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a specific term where one exists.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/concession_grazing">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/concession"/>
+        <skos:definition xml:lang="en">A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>concession grazing</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Concessions</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit">
+        <skos:definition xml:lang="en">A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>minerals permit</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_exploration">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit"/>
+        <skos:definition xml:lang="en">A minerals exploration permit: identifying and evaluating mineral deposits, including by drilling and bulk sampling.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>minerals permit exploration</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals minerals permits.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_mining">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit"/>
+        <skos:definition xml:lang="en">A minerals mining permit: extracting Crown-owned minerals.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>minerals permit mining</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_prospecting">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit"/>
+        <skos:definition xml:lang="en">A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>minerals permit prospecting</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals minerals permits.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit">
+        <skos:definition xml:lang="en">A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>petroleum permit</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals petroleum permits. A permit is a right over the land that is independent of its surface use.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer the specific permit type where known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit_exploration">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit"/>
+        <skos:definition xml:lang="en">A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>petroleum permit exploration</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals petroleum permits.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit_mining">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit"/>
+        <skos:definition xml:lang="en">A petroleum mining permit: producing petroleum from a discovered field.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>petroleum permit mining</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: New Zealand Petroleum and Minerals petroleum permits.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown minerals</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing">
+        <skos:definition xml:lang="en">A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing"/>
+        <skos:definition xml:lang="en">A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing customary</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary_mataitai">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary"/>
+        <skos:definition xml:lang="en">A mātaitai reserve: a traditional fishing ground managed by tangata whenua through appointed tangata tiaki/kaitiaki, in which commercial fishing is generally excluded and recreational fishing may be regulated by bylaw.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing customary mātaitai</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Fisheries New Zealand customary fisheries management areas.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary_taiapure">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary"/>
+        <skos:definition xml:lang="en">A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing customary taiāpure</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Fisheries New Zealand customary fisheries management areas.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_no_take">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing"/>
+        <skos:definition xml:lang="en">A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing no-take</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation marine reserves. Use with the water attribute.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Fishing areas</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_areas">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting">
+        <skos:definition xml:lang="en">A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>hunting</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html).</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_open">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting"/>
+        <skos:definition xml:lang="en">An open hunting area on public conservation land: hunting is permitted under an open area hunting permit.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>hunting open</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_prohibited">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting"/>
+        <skos:definition xml:lang="en">Hunting is prohibited, for example in some national park, reserve or ecological areas.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>hunting prohibited</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_restricted">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting"/>
+        <skos:definition xml:lang="en">A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>hunting restricted</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas. Restricted does not mean prohibited.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Hunting areas</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant">
+        <skos:definition xml:lang="en">A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Conservation Act 1987, s 27.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Department of Conservation.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_kawenata">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation kawenata</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Ngā Whenua Rāhui.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_qeii">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation qeii</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: QEII National Trust covenant data; PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_reserves">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Reserves Act 1977, s 77.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation reserves</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_land">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant land</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement">
+        <skos:definition xml:lang="en">An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement"/>
+        <skos:definition xml:lang="en">An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement public access</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest">
+        <skos:definition xml:lang="en">Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>emissions trading forest</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip">
+        <skos:definition xml:lang="en">An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>esplanade strip</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Distinct from an esplanade reserve, which is land vested as a reserve.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry">
+        <skos:definition xml:lang="en">A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
+        <skos:definition xml:lang="en">A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry licence crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
+        <skos:definition xml:lang="en">A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry right</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre">
+        <skos:definition xml:lang="en">A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>profit a prendre</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.html">
+    <dct:format>text/html</dct:format>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.jsonld">
+        <dct:format>application/ld+json</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.rdf">
+        <dct:format>application/rdf+xml</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.ttl">
+        <dct:format>text/turtle</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+      </foaf:Document>
+    </dct:hasFormat>
+  </foaf:Document>
+</rdf:RDF>

@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -8,6 +8,14 @@
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
+    {
+      "@id": "luc:brownfield_development",
+      "skos:notation": "3.9.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Brownfield development"
+      }
+    },
     {
       "@id": "luc:built_environment",
       "skos:notation": "3.0.0",
@@ -33,22 +41,6 @@
       }
     },
     {
-      "@id": "luc:vacant_transitioning_land_urban.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:vacant_transitioning_land_urban.ttl"
-        },
-        {
-          "@id": "luc:vacant_transitioning_land_urban.jsonld"
-        },
-        {
-          "@id": "luc:vacant_transitioning_land_urban.rdf"
-        }
-      ]
-    },
-    {
       "@id": "luc:vacant_transitioning_land_urban",
       "@type": "skos:Concept",
       "foaf:isPrimaryTopicOf": {
@@ -64,10 +56,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:narrower": [
@@ -75,10 +70,10 @@
           "@id": "luc:brownfield_development"
         },
         {
-          "@id": "luc:vacant_land"
+          "@id": "luc:greenfield_development"
         },
         {
-          "@id": "luc:greenfield_development"
+          "@id": "luc:vacant_land"
         }
       ],
       "skos:notation": "3.9.0",
@@ -88,9 +83,33 @@
       }
     },
     {
+      "@id": "luc:vacant_transitioning_land_urban.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:vacant_transitioning_land_urban.jsonld"
+        },
+        {
+          "@id": "luc:vacant_transitioning_land_urban.rdf"
+        },
+        {
+          "@id": "luc:vacant_transitioning_land_urban.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:vacant_transitioning_land_urban.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:vacant_transitioning_land_urban"
+      }
+    },
+    {
       "@id": "luc:vacant_transitioning_land_urban.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:vacant_transitioning_land_urban"
       }
@@ -98,23 +117,7 @@
     {
       "@id": "luc:vacant_transitioning_land_urban.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:vacant_transitioning_land_urban"
-      }
-    },
-    {
-      "@id": "luc:brownfield_development",
-      "skos:notation": "3.9.1",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Brownfield development"
-      }
-    },
-    {
-      "@id": "luc:vacant_transitioning_land_urban.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:vacant_transitioning_land_urban"
       }

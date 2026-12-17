@@ -1,36 +1,12 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "luc:farm_buildings_infrastructure.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "luc:farm_buildings_infrastructure"
-      }
-    },
-    {
-      "@id": "luc:farm_buildings_infrastructure.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:farm_buildings_infrastructure"
-      }
-    },
-    {
-      "@id": "luc:farm_buildings_infrastructure.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "luc:farm_buildings_infrastructure"
-      }
-    },
     {
       "@id": "luc:farm_buildings_infrastructure",
       "@type": "skos:Concept",
@@ -50,10 +26,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "3.4.5",
@@ -69,18 +48,42 @@
     {
       "@id": "luc:farm_buildings_infrastructure.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:farm_buildings_infrastructure.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:farm_buildings_infrastructure.jsonld"
         },
         {
           "@id": "luc:farm_buildings_infrastructure.rdf"
+        },
+        {
+          "@id": "luc:farm_buildings_infrastructure.ttl"
         }
       ]
+    },
+    {
+      "@id": "luc:farm_buildings_infrastructure.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:farm_buildings_infrastructure"
+      }
+    },
+    {
+      "@id": "luc:farm_buildings_infrastructure.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:farm_buildings_infrastructure"
+      }
+    },
+    {
+      "@id": "luc:farm_buildings_infrastructure.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:farm_buildings_infrastructure"
+      }
     },
     {
       "@id": "luc:manufacturing_industrial",

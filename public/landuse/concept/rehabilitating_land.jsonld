@@ -1,36 +1,12 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "luc:rehabilitating_land.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:rehabilitating_land"
-      }
-    },
-    {
-      "@id": "luc:rehabilitating_land.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:rehabilitating_land.ttl"
-        },
-        {
-          "@id": "luc:rehabilitating_land.jsonld"
-        },
-        {
-          "@id": "luc:rehabilitating_land.rdf"
-        }
-      ]
-    },
     {
       "@id": "luc:rehabilitating_land",
       "@type": "skos:Concept",
@@ -47,9 +23,14 @@
         "@language": "en",
         "@value": "Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.4.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -61,27 +42,51 @@
       }
     },
     {
-      "@id": "luc:unused_and_transitioning",
-      "skos:notation": "1.4.0",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Unused and transitioning land"
+      "@id": "luc:rehabilitating_land.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:rehabilitating_land.jsonld"
+        },
+        {
+          "@id": "luc:rehabilitating_land.rdf"
+        },
+        {
+          "@id": "luc:rehabilitating_land.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:rehabilitating_land.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:rehabilitating_land"
       }
     },
     {
       "@id": "luc:rehabilitating_land.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:rehabilitating_land"
       }
     },
     {
-      "@id": "luc:rehabilitating_land.jsonld",
+      "@id": "luc:rehabilitating_land.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:rehabilitating_land"
+      }
+    },
+    {
+      "@id": "luc:unused_and_transitioning",
+      "skos:notation": "1.4.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Unused and transitioning land"
       }
     }
   ]

@@ -1,49 +1,20 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:mangoes.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
+      "@id": "com:fruit",
+      "skos:member": {
         "@id": "com:mangoes"
-      }
-    },
-    {
-      "@id": "com:mangoes.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:mangoes"
-      }
-    },
-    {
-      "@id": "com:mangoes.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:mangoes.ttl"
-        },
-        {
-          "@id": "com:mangoes.jsonld"
-        },
-        {
-          "@id": "com:mangoes.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "lus:commodities",
-      "dcterms:title": {
+      },
+      "skos:prefLabel": {
         "@language": "en",
-        "@value": "NZLUM commodities"
+        "@value": "Fruit"
       }
     },
     {
@@ -58,21 +29,50 @@
       "skos:notation": "mangoes"
     },
     {
-      "@id": "com:mangoes.ttl",
+      "@id": "com:mangoes.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:mangoes.jsonld"
+        },
+        {
+          "@id": "com:mangoes.rdf"
+        },
+        {
+          "@id": "com:mangoes.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:mangoes.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "com:mangoes"
       }
     },
     {
-      "@id": "com:fruit",
-      "skos:member": {
+      "@id": "com:mangoes.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
         "@id": "com:mangoes"
-      },
-      "skos:prefLabel": {
+      }
+    },
+    {
+      "@id": "com:mangoes.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:mangoes"
+      }
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
         "@language": "en",
-        "@value": "Fruit"
+        "@value": "NZLUM commodities"
       }
     }
   ]

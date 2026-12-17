@@ -1,28 +1,12 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "luc:railways.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:railways.ttl"
-        },
-        {
-          "@id": "luc:railways.jsonld"
-        },
-        {
-          "@id": "luc:railways.rdf"
-        }
-      ]
-    },
     {
       "@id": "luc:railways",
       "@type": "skos:Concept",
@@ -38,10 +22,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "3.6.3",
@@ -51,17 +38,41 @@
       }
     },
     {
-      "@id": "luc:railways.rdf",
+      "@id": "luc:railways.html",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:railways.jsonld"
+        },
+        {
+          "@id": "luc:railways.rdf"
+        },
+        {
+          "@id": "luc:railways.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:railways.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:railways"
       }
     },
     {
-      "@id": "luc:railways.jsonld",
+      "@id": "luc:railways.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:railways"
+      }
+    },
+    {
+      "@id": "luc:railways.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:railways"
       }
@@ -72,14 +83,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Transportation"
-      }
-    },
-    {
-      "@id": "luc:railways.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:railways"
       }
     }
   ]

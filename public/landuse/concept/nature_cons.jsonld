@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -13,6 +13,30 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Conservation and Minimal Use"
+      }
+    },
+    {
+      "@id": "luc:habitat_or_species_management",
+      "skos:notation": "1.1.5",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Habitat or species management area"
+      }
+    },
+    {
+      "@id": "luc:national_park",
+      "skos:notation": "1.1.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "National Park"
+      }
+    },
+    {
+      "@id": "luc:natural_feature_protection",
+      "skos:notation": "1.1.4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Natural feature protection"
       }
     },
     {
@@ -30,18 +54,21 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:narrower": [
         {
-          "@id": "luc:wilderness"
+          "@id": "luc:habitat_or_species_management"
         },
         {
-          "@id": "luc:strict_nature_res"
+          "@id": "luc:national_park"
         },
         {
           "@id": "luc:natural_feature_protection"
@@ -53,10 +80,10 @@
           "@id": "luc:protected_landscape"
         },
         {
-          "@id": "luc:national_park"
+          "@id": "luc:strict_nature_res"
         },
         {
-          "@id": "luc:habitat_or_species_management"
+          "@id": "luc:wilderness"
         }
       ],
       "skos:notation": "1.1.0",
@@ -66,27 +93,43 @@
       }
     },
     {
-      "@id": "luc:wilderness",
-      "skos:notation": "1.1.2",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Wilderness area"
+      "@id": "luc:nature_cons.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:nature_cons.jsonld"
+        },
+        {
+          "@id": "luc:nature_cons.rdf"
+        },
+        {
+          "@id": "luc:nature_cons.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:nature_cons.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:nature_cons"
       }
     },
     {
-      "@id": "luc:natural_feature_protection",
-      "skos:notation": "1.1.4",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Natural feature protection"
+      "@id": "luc:nature_cons.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:nature_cons"
       }
     },
     {
-      "@id": "luc:strict_nature_res",
-      "skos:notation": "1.1.1",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Strict nature reserve"
+      "@id": "luc:nature_cons.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:nature_cons"
       }
     },
     {
@@ -98,54 +141,6 @@
       }
     },
     {
-      "@id": "luc:national_park",
-      "skos:notation": "1.1.3",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "National Park"
-      }
-    },
-    {
-      "@id": "luc:nature_cons.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:nature_cons.ttl"
-        },
-        {
-          "@id": "luc:nature_cons.jsonld"
-        },
-        {
-          "@id": "luc:nature_cons.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "luc:nature_cons.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "luc:nature_cons"
-      }
-    },
-    {
-      "@id": "luc:habitat_or_species_management",
-      "skos:notation": "1.1.5",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Habitat or species management area"
-      }
-    },
-    {
-      "@id": "luc:nature_cons.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:nature_cons"
-      }
-    },
-    {
       "@id": "luc:protected_landscape",
       "skos:notation": "1.1.6",
       "skos:prefLabel": {
@@ -154,11 +149,19 @@
       }
     },
     {
-      "@id": "luc:nature_cons.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "luc:nature_cons"
+      "@id": "luc:strict_nature_res",
+      "skos:notation": "1.1.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Strict nature reserve"
+      }
+    },
+    {
+      "@id": "luc:wilderness",
+      "skos:notation": "1.1.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wilderness area"
       }
     }
   ]

@@ -1,25 +1,25 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 luc:built_environment.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:built_environment.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:built_environment.jsonld,
         luc:built_environment.rdf,
         luc:built_environment.ttl .
 
 luc:built_environment.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:built_environment.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:built_environment.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:commercial skos:notation "3.3.0" ;
@@ -51,12 +51,15 @@ luc:waste_treatment_disposal skos:notation "3.8.0" ;
 
 lus:nzlum0.3.0 skos:hasTopConcept luc:built_environment .
 
+lus:nzlum0.5.0 skos:hasTopConcept luc:built_environment .
+
 lus:nzlum0.4.0 skos:hasTopConcept luc:built_environment .
 
 luc:built_environment a skos:Concept ;
     skos:definition "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."@en ;
     skos:inScheme lus:nzlum0.3.0,
-        lus:nzlum0.4.0 ;
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:commercial,
         luc:manufacturing_industrial,
         luc:mining,

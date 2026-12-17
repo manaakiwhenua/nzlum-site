@@ -11,12 +11,22 @@
 <script type="application/ld+json">{
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
+    {
+      "@id": "com:cereals",
+      "skos:member": {
+        "@id": "com:rice"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Cereals"
+      }
+    },
     {
       "@id": "com:rice",
       "@type": "skos:Concept",
@@ -29,60 +39,50 @@
       "skos:notation": "rice"
     },
     {
-      "@id": "com:cereals",
-      "skos:member": {
-        "@id": "com:rice"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Cereals"
-      }
-    },
-    {
-      "@id": "com:rice.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:rice"
-      }
-    },
-    {
-      "@id": "com:rice.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:rice"
-      }
-    },
-    {
       "@id": "com:rice.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:rice.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "com:rice.jsonld"
         },
         {
           "@id": "com:rice.rdf"
+        },
+        {
+          "@id": "com:rice.ttl"
         }
       ]
     },
     {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
+      "@id": "com:rice.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:rice"
       }
     },
     {
       "@id": "com:rice.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "com:rice"
+      }
+    },
+    {
+      "@id": "com:rice.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:rice"
+      }
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM commodities"
       }
     }
   ]

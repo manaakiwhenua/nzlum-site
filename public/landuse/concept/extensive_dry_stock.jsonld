@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -8,46 +8,6 @@
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "luc:extensive_dry_stock.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "luc:extensive_dry_stock"
-      }
-    },
-    {
-      "@id": "luc:extensive_dry_stock.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:extensive_dry_stock.ttl"
-        },
-        {
-          "@id": "luc:extensive_dry_stock.jsonld"
-        },
-        {
-          "@id": "luc:extensive_dry_stock.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "luc:extensive_dry_stock.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "luc:extensive_dry_stock"
-      }
-    },
-    {
-      "@id": "luc:extensive_dry_stock.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:extensive_dry_stock"
-      }
-    },
     {
       "@id": "luc:extensive_dry_stock",
       "@type": "skos:Concept",
@@ -64,10 +24,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "2.2.3",
@@ -78,7 +41,7 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
+          "@value": "Arable or winter forage crops are unlikely to be common rotations in this land-use category"
         },
         {
           "@language": "en",
@@ -86,12 +49,52 @@
         },
         {
           "@language": "en",
-          "@value": "Arable or winter forage crops are unlikely to be common rotations in this land-use category"
+          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
         }
       ],
       "skos:usageNote": {
         "@language": "en",
         "@value": "The specific commodity or commodities should be noted if known."
+      }
+    },
+    {
+      "@id": "luc:extensive_dry_stock.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:extensive_dry_stock.jsonld"
+        },
+        {
+          "@id": "luc:extensive_dry_stock.rdf"
+        },
+        {
+          "@id": "luc:extensive_dry_stock.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:extensive_dry_stock.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:extensive_dry_stock"
+      }
+    },
+    {
+      "@id": "luc:extensive_dry_stock.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:extensive_dry_stock"
+      }
+    },
+    {
+      "@id": "luc:extensive_dry_stock.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:extensive_dry_stock"
       }
     },
     {

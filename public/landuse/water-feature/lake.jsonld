@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -10,25 +10,9 @@
   "@graph": [
     {
       "@id": "lus:water_features",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM water features"
-      }
-    },
-    {
-      "@id": "wtr:lake.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "wtr:lake"
-      }
-    },
-    {
-      "@id": "wtr:lake.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "wtr:lake"
       }
     },
     {
@@ -42,34 +26,64 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "lake",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."
+      },
       "skos:usageNote": {
         "@language": "en",
         "@value": "Matches any value prefixed with 'lake' (e.g. 'lake bed')."
       }
     },
     {
-      "@id": "wtr:lake.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "wtr:lake"
-      }
-    },
-    {
       "@id": "wtr:lake.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "wtr:lake.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "wtr:lake.jsonld"
         },
         {
           "@id": "wtr:lake.rdf"
+        },
+        {
+          "@id": "wtr:lake.ttl"
         }
       ]
+    },
+    {
+      "@id": "wtr:lake.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "wtr:lake"
+      }
+    },
+    {
+      "@id": "wtr:lake.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "wtr:lake"
+      }
+    },
+    {
+      "@id": "wtr:lake.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "wtr:lake"
+      }
+    },
+    {
+      "@id": "wtr:lakes",
+      "skos:member": {
+        "@id": "wtr:lake"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
     }
   ]
 }

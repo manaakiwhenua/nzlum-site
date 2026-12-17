@@ -1,0 +1,42 @@
+---
+title: Zoning
+description: Recording the district plan zone of a property
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Zoning shows how a district plan intends land to be used. Recording it alongside the land-use class lets you compare planned use with actual use, and helps identify land that is likely to change use, such as rural land zoned for future urban development.
+
+NZLUM records the district plan zone in the `zone` attribute, using the zone names in the [National Planning Standards](https://environment.govt.nz/publications/national-planning-standards/) (Ministry for the Environment, 2019, updated February 2022). District plans that follow the standards use these names, so most zones can be recorded as they appear in the plan.
+
+## Zones
+
+The standards define 31 zones in six groups:
+
+| Group | Zones |
+| --- | --- |
+| Residential | `large lot residential`, `low density residential`, `general residential`, `medium density residential`, `high density residential` |
+| Rural | `general rural`, `rural production`, `rural lifestyle`, `settlement` |
+| Commercial and mixed use | `neighbourhood centre`, `local centre`, `commercial`, `large format retail`, `mixed use`, `town centre`, `metropolitan centre`, `city centre` |
+| Industrial | `light industrial`, `general industrial`, `heavy industrial` |
+| Open space and recreation | `natural open space`, `open space`, `sport and active recreation` |
+| Special purpose | `airport`, `corrections`, `future urban`, `hospital`, `māori purpose`, `port`, `stadium`, `tertiary education` |
+
+Zones are written in lower case without the word "zone": land in the Large format retail zone is recorded as `large format retail`. The [zones term list](/landuse/scheme/zones) gives each zone's description from the standards and its standard map colour.
+
+## Recording zones
+
+- **Use the operative district plan.** Record the zoning in the plan currently in force, not zoning proposed in a plan review or plan change. Note the plan and its date in `source_data` and `source_date`.
+- **Record every zone that applies.** If land is split between zones, list each one, separated by commas: `general rural,rural lifestyle`.
+- **Plans with older zone names.** Some district plans have not yet adopted the standard names, and use names such as "Rural 1" or "Residential A". Record the standard zone whose description matches the plan zone. If none matches, leave `zone` empty.
+- **Council special purpose zones.** Councils can create special purpose zones that are not in the standards. Record these as `special purpose`.
+- **Overlays and precincts are not zones.** Don't record overlays, precincts, designations or other planning layers in `zone`.
+
+<Aside title="Zoning is changing">
+The Planning Act 2026 replaces the Resource Management Act 1991, under which the current standards were made. New national standard zones are expected from 2027, and councils will move to them over the following years. NZLUM will add the new zones when they are published. Until then, record zones from the operative district plan as described above.
+</Aside>
+
+## Downloads
+
+- [Zones term list](/landuse/scheme/zones) (web page), also as [RDF (Turtle)](/landuse/scheme/zones.ttl)
+- [Excel spreadsheet](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/zones.xlsx) and [Markdown table](https://github.com/manaakiwhenua/nzsluc/blob/main/classification-systems/nzlum/build/zones.md), in the NZLUM GitHub repository

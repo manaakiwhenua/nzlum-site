@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -9,33 +9,9 @@
   },
   "@graph": [
     {
-      "@id": "luc:national_park.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:national_park.ttl"
-        },
-        {
-          "@id": "luc:national_park.jsonld"
-        },
-        {
-          "@id": "luc:national_park.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "luc:nature_cons",
-      "skos:notation": "1.1.0",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Nature conservation"
-      }
-    },
-    {
       "@id": "luc:national_park",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."
       },
@@ -52,10 +28,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "1.1.3",
@@ -65,17 +44,25 @@
       }
     },
     {
-      "@id": "luc:national_park.ttl",
+      "@id": "luc:national_park.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:national_park"
-      }
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:national_park.jsonld"
+        },
+        {
+          "@id": "luc:national_park.rdf"
+        },
+        {
+          "@id": "luc:national_park.ttl"
+        }
+      ]
     },
     {
       "@id": "luc:national_park.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:national_park"
       }
@@ -83,9 +70,25 @@
     {
       "@id": "luc:national_park.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:national_park"
+      }
+    },
+    {
+      "@id": "luc:national_park.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:national_park"
+      }
+    },
+    {
+      "@id": "luc:nature_cons",
+      "skos:notation": "1.1.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Nature conservation"
       }
     }
   ]

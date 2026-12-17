@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -8,35 +8,11 @@
   },
   "@graph": [
     {
-      "@id": "luc:natural_heritage.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "luc:natural_heritage"
-      }
-    },
-    {
-      "@id": "luc:natural_heritage.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "luc:natural_heritage"
-      }
-    },
-    {
       "@id": "luc:cultural_natural_heritage",
       "skos:notation": "1.2.0",
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Cultural and natural heritage"
-      }
-    },
-    {
-      "@id": "luc:natural_heritage.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:natural_heritage"
       }
     },
     {
@@ -54,10 +30,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "1.2.3",
@@ -69,18 +48,42 @@
     {
       "@id": "luc:natural_heritage.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:natural_heritage.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:natural_heritage.jsonld"
         },
         {
           "@id": "luc:natural_heritage.rdf"
+        },
+        {
+          "@id": "luc:natural_heritage.ttl"
         }
       ]
+    },
+    {
+      "@id": "luc:natural_heritage.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:natural_heritage"
+      }
+    },
+    {
+      "@id": "luc:natural_heritage.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:natural_heritage"
+      }
+    },
+    {
+      "@id": "luc:natural_heritage.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:natural_heritage"
+      }
     }
   ]
 }

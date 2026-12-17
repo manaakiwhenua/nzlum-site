@@ -1,12 +1,22 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
+    {
+      "@id": "com:pulses",
+      "skos:member": {
+        "@id": "com:vetches"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Pulses"
+      }
+    },
     {
       "@id": "com:vetches",
       "@type": "skos:Concept",
@@ -21,23 +31,31 @@
     {
       "@id": "com:vetches.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:vetches.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "com:vetches.jsonld"
         },
         {
           "@id": "com:vetches.rdf"
+        },
+        {
+          "@id": "com:vetches.ttl"
         }
       ]
     },
     {
+      "@id": "com:vetches.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:vetches"
+      }
+    },
+    {
       "@id": "com:vetches.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "com:vetches"
       }
@@ -45,32 +63,14 @@
     {
       "@id": "com:vetches.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "com:vetches"
-      }
-    },
-    {
-      "@id": "com:vetches.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:vetches"
-      }
-    },
-    {
-      "@id": "com:pulses",
-      "skos:member": {
-        "@id": "com:vetches"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Pulses"
       }
     },
     {
       "@id": "lus:commodities",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
       }

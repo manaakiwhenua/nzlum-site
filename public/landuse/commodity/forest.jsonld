@@ -1,7 +1,7 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
@@ -12,40 +12,20 @@
       "skos:notation": "bamboo"
     },
     {
-      "@id": "com:christmas_trees",
-      "skos:notation": "christmas trees"
-    },
-    {
-      "@id": "com:sawlogs",
-      "skos:notation": "sawlogs"
-    },
-    {
       "@id": "com:carbon_forest_permanent",
       "skos:notation": "carbon forest permanent"
     },
     {
-      "@id": "com:forest.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:forest.ttl"
-        },
-        {
-          "@id": "com:forest.jsonld"
-        },
-        {
-          "@id": "com:forest.rdf"
-        }
-      ]
+      "@id": "com:carbon_forest_standard",
+      "skos:notation": "carbon forest standard"
     },
     {
-      "@id": "com:forest.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:forest"
-      }
+      "@id": "com:christmas_trees",
+      "skos:notation": "christmas trees"
+    },
+    {
+      "@id": "com:eucalyptus_oil",
+      "skos:notation": "eucalyptus oil"
     },
     {
       "@id": "com:forest",
@@ -58,31 +38,31 @@
       },
       "skos:member": [
         {
-          "@id": "com:christmas_trees"
-        },
-        {
           "@id": "com:bamboo"
-        },
-        {
-          "@id": "com:oil_mallee"
-        },
-        {
-          "@id": "com:carbon_forest_standard"
-        },
-        {
-          "@id": "com:sawlogs"
-        },
-        {
-          "@id": "com:sandalwood"
-        },
-        {
-          "@id": "com:eucalyptus_oil"
         },
         {
           "@id": "com:carbon_forest_permanent"
         },
         {
+          "@id": "com:carbon_forest_standard"
+        },
+        {
+          "@id": "com:christmas_trees"
+        },
+        {
+          "@id": "com:eucalyptus_oil"
+        },
+        {
+          "@id": "com:oil_mallee"
+        },
+        {
           "@id": "com:pulp_wood"
+        },
+        {
+          "@id": "com:sandalwood"
+        },
+        {
+          "@id": "com:sawlogs"
         },
         {
           "@id": "com:tea_tree"
@@ -94,51 +74,71 @@
       }
     },
     {
-      "@id": "com:forest.ttl",
+      "@id": "com:forest.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:forest"
-      }
-    },
-    {
-      "@id": "com:eucalyptus_oil",
-      "skos:notation": "eucalyptus oil"
-    },
-    {
-      "@id": "com:sandalwood",
-      "skos:notation": "sandalwood"
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:forest.jsonld"
+        },
+        {
+          "@id": "com:forest.rdf"
+        },
+        {
+          "@id": "com:forest.ttl"
+        }
+      ]
     },
     {
       "@id": "com:forest.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "com:forest"
       }
     },
     {
-      "@id": "com:pulp_wood",
-      "skos:notation": "pulp wood"
-    },
-    {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
+      "@id": "com:forest.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:forest"
       }
     },
     {
-      "@id": "com:carbon_forest_standard",
-      "skos:notation": "carbon forest standard"
+      "@id": "com:forest.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:forest"
+      }
     },
     {
       "@id": "com:oil_mallee",
       "skos:notation": "oil mallee"
     },
     {
+      "@id": "com:pulp_wood",
+      "skos:notation": "pulp wood"
+    },
+    {
+      "@id": "com:sandalwood",
+      "skos:notation": "sandalwood"
+    },
+    {
+      "@id": "com:sawlogs",
+      "skos:notation": "sawlogs"
+    },
+    {
       "@id": "com:tea_tree",
       "skos:notation": "tea tree"
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM commodities"
+      }
     }
   ]
 }

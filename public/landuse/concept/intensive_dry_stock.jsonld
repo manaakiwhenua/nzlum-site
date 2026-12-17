@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -9,19 +9,11 @@
   },
   "@graph": [
     {
-      "@id": "luc:intensive_dry_stock.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "luc:intensive_dry_stock"
-      }
-    },
-    {
-      "@id": "luc:intensive_dry_stock.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "luc:intensive_dry_stock"
+      "@id": "luc:grazing_modified_pasture_systems",
+      "skos:notation": "2.2.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Grazing modified pasture systems"
       }
     },
     {
@@ -49,10 +41,13 @@
       },
       "skos:inScheme": [
         {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.3.0"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
       "skos:notation": "2.2.2",
@@ -70,36 +65,44 @@
       }
     },
     {
-      "@id": "luc:intensive_dry_stock.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:intensive_dry_stock"
-      }
-    },
-    {
-      "@id": "luc:grazing_modified_pasture_systems",
-      "skos:notation": "2.2.0",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Grazing modified pasture systems"
-      }
-    },
-    {
       "@id": "luc:intensive_dry_stock.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:intensive_dry_stock.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:intensive_dry_stock.jsonld"
         },
         {
           "@id": "luc:intensive_dry_stock.rdf"
+        },
+        {
+          "@id": "luc:intensive_dry_stock.ttl"
         }
       ]
+    },
+    {
+      "@id": "luc:intensive_dry_stock.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:intensive_dry_stock"
+      }
+    },
+    {
+      "@id": "luc:intensive_dry_stock.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:intensive_dry_stock"
+      }
+    },
+    {
+      "@id": "luc:intensive_dry_stock.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:intensive_dry_stock"
+      }
     }
   ]
 }

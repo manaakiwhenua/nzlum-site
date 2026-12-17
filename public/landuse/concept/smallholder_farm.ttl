@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -9,28 +9,29 @@ luc:production_agriculture_plantations skos:notation "2.0.0" ;
     skos:prefLabel "Production agriculture and plantations"@en .
 
 luc:smallholder_farm.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:smallholder_farm.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:smallholder_farm.jsonld,
         luc:smallholder_farm.rdf,
         luc:smallholder_farm.ttl .
 
 luc:smallholder_farm.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:smallholder_farm .
 
 luc:smallholder_farm.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:smallholder_farm .
 
 luc:smallholder_farm.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:smallholder_farm .
 
 luc:smallholder_farm a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:changeNote "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en ;
     skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.9.0" ;
     skos:prefLabel "Smallholder farm"@en ;
     skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
