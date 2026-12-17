@@ -1,74 +1,27 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:mustard",
-      "skos:notation": "mustard "
+      "@id": "com:canola",
+      "skos:notation": "canola"
     },
     {
       "@id": "com:chia",
       "skos:notation": "chia"
     },
     {
-      "@id": "com:soybeans",
-      "skos:notation": "soybeans"
-    },
-    {
-      "@id": "com:oilseeds.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:oilseeds.ttl"
-        },
-        {
-          "@id": "com:oilseeds.jsonld"
-        },
-        {
-          "@id": "com:oilseeds.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "com:oilseeds.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:oilseeds"
-      }
-    },
-    {
-      "@id": "com:safflower",
-      "skos:notation": "safflower"
-    },
-    {
       "@id": "com:flaxseed",
       "skos:notation": "flaxseed"
     },
     {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
-      }
-    },
-    {
-      "@id": "com:peanuts",
-      "skos:notation": "peanuts"
-    },
-    {
-      "@id": "com:oilseeds.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:oilseeds"
-      }
+      "@id": "com:mustard",
+      "skos:notation": "mustard "
     },
     {
       "@id": "com:oilseeds",
@@ -81,28 +34,28 @@
       },
       "skos:member": [
         {
-          "@id": "com:safflower"
+          "@id": "com:canola"
         },
         {
-          "@id": "com:peanuts"
+          "@id": "com:chia"
         },
         {
           "@id": "com:flaxseed"
         },
         {
-          "@id": "com:canola"
+          "@id": "com:mustard"
+        },
+        {
+          "@id": "com:peanuts"
+        },
+        {
+          "@id": "com:safflower"
         },
         {
           "@id": "com:sesame"
         },
         {
-          "@id": "com:mustard"
-        },
-        {
           "@id": "com:soybeans"
-        },
-        {
-          "@id": "com:chia"
         },
         {
           "@id": "com:sunflower"
@@ -114,24 +67,71 @@
       }
     },
     {
+      "@id": "com:oilseeds.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:oilseeds.jsonld"
+        },
+        {
+          "@id": "com:oilseeds.rdf"
+        },
+        {
+          "@id": "com:oilseeds.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:oilseeds.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:oilseeds"
+      }
+    },
+    {
+      "@id": "com:oilseeds.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:oilseeds"
+      }
+    },
+    {
+      "@id": "com:oilseeds.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:oilseeds"
+      }
+    },
+    {
+      "@id": "com:peanuts",
+      "skos:notation": "peanuts"
+    },
+    {
+      "@id": "com:safflower",
+      "skos:notation": "safflower"
+    },
+    {
       "@id": "com:sesame",
       "skos:notation": "sesame"
+    },
+    {
+      "@id": "com:soybeans",
+      "skos:notation": "soybeans"
     },
     {
       "@id": "com:sunflower",
       "skos:notation": "sunflower"
     },
     {
-      "@id": "com:oilseeds.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:oilseeds"
+      "@id": "lus:commodities",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM commodities"
       }
-    },
-    {
-      "@id": "com:canola",
-      "skos:notation": "canola"
     }
   ]
 }

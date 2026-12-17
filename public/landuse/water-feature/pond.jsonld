@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -9,28 +9,11 @@
   },
   "@graph": [
     {
-      "@id": "wtr:pond.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "wtr:pond"
+      "@id": "lus:water_features",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM water features"
       }
-    },
-    {
-      "@id": "wtr:pond.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "wtr:pond.ttl"
-        },
-        {
-          "@id": "wtr:pond.jsonld"
-        },
-        {
-          "@id": "wtr:pond.rdf"
-        }
-      ]
     },
     {
       "@id": "wtr:pond",
@@ -45,26 +28,53 @@
       "skos:notation": "pond"
     },
     {
-      "@id": "lus:water_features",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM water features"
+      "@id": "wtr:pond.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "wtr:pond.jsonld"
+        },
+        {
+          "@id": "wtr:pond.rdf"
+        },
+        {
+          "@id": "wtr:pond.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "wtr:pond.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "wtr:pond"
       }
     },
     {
       "@id": "wtr:pond.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "wtr:pond"
       }
     },
     {
-      "@id": "wtr:pond.jsonld",
+      "@id": "wtr:pond.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "wtr:pond"
+      }
+    },
+    {
+      "@id": "wtr:ponds_lagoons",
+      "skos:member": {
+        "@id": "wtr:pond"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ponds and lagoons"
       }
     }
   ]

@@ -1,34 +1,20 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:sawlogs.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:sawlogs.ttl"
-        },
-        {
-          "@id": "com:sawlogs.jsonld"
-        },
-        {
-          "@id": "com:sawlogs.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "com:sawlogs.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
+      "@id": "com:forest",
+      "skos:member": {
         "@id": "com:sawlogs"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Forest"
       }
     },
     {
@@ -43,36 +29,50 @@
       "skos:notation": "sawlogs"
     },
     {
-      "@id": "com:forest",
-      "skos:member": {
-        "@id": "com:sawlogs"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Forest"
-      }
+      "@id": "com:sawlogs.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:sawlogs.jsonld"
+        },
+        {
+          "@id": "com:sawlogs.rdf"
+        },
+        {
+          "@id": "com:sawlogs.ttl"
+        }
+      ]
     },
     {
       "@id": "com:sawlogs.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:sawlogs"
+      }
+    },
+    {
+      "@id": "com:sawlogs.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:sawlogs"
+      }
+    },
+    {
+      "@id": "com:sawlogs.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "com:sawlogs"
       }
     },
     {
       "@id": "lus:commodities",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
-      }
-    },
-    {
-      "@id": "com:sawlogs.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:sawlogs"
       }
     }
   ]

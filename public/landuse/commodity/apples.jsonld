@@ -1,28 +1,12 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "com:apples.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:apples"
-      }
-    },
-    {
-      "@id": "com:apples.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:apples"
-      }
-    },
     {
       "@id": "com:apples",
       "@type": "skos:Concept",
@@ -37,30 +21,39 @@
     {
       "@id": "com:apples.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:apples.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "com:apples.jsonld"
         },
         {
           "@id": "com:apples.rdf"
+        },
+        {
+          "@id": "com:apples.ttl"
         }
       ]
     },
     {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
+      "@id": "com:apples.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:apples"
       }
     },
     {
-      "@id": "com:apples.jsonld",
+      "@id": "com:apples.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:apples"
+      }
+    },
+    {
+      "@id": "com:apples.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "com:apples"
       }
@@ -73,6 +66,13 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Fruit"
+      }
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM commodities"
       }
     }
   ]

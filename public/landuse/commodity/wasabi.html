@@ -11,18 +11,20 @@
 <script type="application/ld+json">{
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:wasabi.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
+      "@id": "com:crop",
+      "skos:member": {
         "@id": "com:wasabi"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crop"
       }
     },
     {
@@ -37,52 +39,50 @@
       "skos:notation": "wasabi"
     },
     {
-      "@id": "com:wasabi.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:wasabi"
-      }
-    },
-    {
       "@id": "com:wasabi.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:wasabi.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "com:wasabi.jsonld"
         },
         {
           "@id": "com:wasabi.rdf"
+        },
+        {
+          "@id": "com:wasabi.ttl"
         }
       ]
     },
     {
       "@id": "com:wasabi.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:wasabi"
+      }
+    },
+    {
+      "@id": "com:wasabi.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:wasabi"
+      }
+    },
+    {
+      "@id": "com:wasabi.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "com:wasabi"
       }
     },
     {
       "@id": "lus:commodities",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
-      }
-    },
-    {
-      "@id": "com:crop",
-      "skos:member": {
-        "@id": "com:wasabi"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Crop"
       }
     }
   ]

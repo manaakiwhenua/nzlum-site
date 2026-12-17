@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -22,14 +22,9 @@
         "@language": "en",
         "@value": "Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density."
       },
-      "skos:inScheme": [
-        {
-          "@id": "lus:nzlum0.4.0"
-        },
-        {
-          "@id": "lus:nzlum0.3.0"
-        }
-      ],
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.4.0"
+      },
       "skos:notation": "3.1.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -37,17 +32,41 @@
       }
     },
     {
-      "@id": "luc:high_density_residential.rdf",
+      "@id": "luc:high_density_residential.html",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:high_density_residential.jsonld"
+        },
+        {
+          "@id": "luc:high_density_residential.rdf"
+        },
+        {
+          "@id": "luc:high_density_residential.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:high_density_residential.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:high_density_residential"
       }
     },
     {
-      "@id": "luc:high_density_residential.jsonld",
+      "@id": "luc:high_density_residential.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:high_density_residential"
+      }
+    },
+    {
+      "@id": "luc:high_density_residential.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:high_density_residential"
       }
@@ -59,30 +78,6 @@
         "@language": "en",
         "@value": "Residential"
       }
-    },
-    {
-      "@id": "luc:high_density_residential.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "luc:high_density_residential"
-      }
-    },
-    {
-      "@id": "luc:high_density_residential.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "luc:high_density_residential.ttl"
-        },
-        {
-          "@id": "luc:high_density_residential.jsonld"
-        },
-        {
-          "@id": "luc:high_density_residential.rdf"
-        }
-      ]
     }
   ]
 }

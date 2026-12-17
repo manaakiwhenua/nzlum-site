@@ -1,24 +1,59 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:herbs.ttl",
+      "@id": "com:herbs",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "com:herbs.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:commodities"
+      },
+      "skos:notation": "herbs"
+    },
+    {
+      "@id": "com:herbs.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:herbs.jsonld"
+        },
+        {
+          "@id": "com:herbs.rdf"
+        },
+        {
+          "@id": "com:herbs.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:herbs.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "com:herbs"
       }
     },
     {
-      "@id": "com:herbs.jsonld",
+      "@id": "com:herbs.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:herbs"
+      }
+    },
+    {
+      "@id": "com:herbs.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "com:herbs"
       }
@@ -34,45 +69,10 @@
       }
     },
     {
-      "@id": "com:herbs",
-      "@type": "skos:Concept",
-      "foaf:isPrimaryTopicOf": {
-        "@id": "com:herbs.html"
-      },
-      "skos:inScheme": {
-        "@id": "lus:commodities"
-      },
-      "skos:notation": "herbs"
-    },
-    {
       "@id": "lus:commodities",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
-      }
-    },
-    {
-      "@id": "com:herbs.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:herbs.ttl"
-        },
-        {
-          "@id": "com:herbs.jsonld"
-        },
-        {
-          "@id": "com:herbs.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "com:herbs.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:herbs"
       }
     }
   ]

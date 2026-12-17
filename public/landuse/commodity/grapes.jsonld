@@ -1,18 +1,20 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:grapes.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
+      "@id": "com:fruit",
+      "skos:member": {
         "@id": "com:grapes"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fruit"
       }
     },
     {
@@ -27,9 +29,25 @@
       "skos:notation": "grapes"
     },
     {
-      "@id": "com:grapes.ttl",
+      "@id": "com:grapes.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:grapes.jsonld"
+        },
+        {
+          "@id": "com:grapes.rdf"
+        },
+        {
+          "@id": "com:grapes.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:grapes.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "com:grapes"
       }
@@ -37,42 +55,24 @@
     {
       "@id": "com:grapes.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "com:grapes"
       }
     },
     {
-      "@id": "com:grapes.html",
+      "@id": "com:grapes.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:grapes.ttl"
-        },
-        {
-          "@id": "com:grapes.jsonld"
-        },
-        {
-          "@id": "com:grapes.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:grapes"
       }
     },
     {
-      "@id": "com:fruit",
-      "skos:member": {
-        "@id": "com:grapes"
-      },
-      "skos:prefLabel": {
+      "@id": "lus:commodities",
+      "dct:title": {
         "@language": "en",
-        "@value": "Fruit"
+        "@value": "NZLUM commodities"
       }
     }
   ]

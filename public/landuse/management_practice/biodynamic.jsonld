@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "mgmt": "https://nzlum.landcareresearch.co.nz/landuse/management_practice/",
@@ -8,36 +8,8 @@
   },
   "@graph": [
     {
-      "@id": "mgmt:crop",
-      "skos:member": {
-        "@id": "mgmt:biodynamic"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Crop"
-      }
-    },
-    {
-      "@id": "mgmt:biodynamic.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "mgmt:biodynamic"
-      }
-    },
-    {
-      "@id": "mgmt:pasture",
-      "skos:member": {
-        "@id": "mgmt:biodynamic"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Pasture"
-      }
-    },
-    {
       "@id": "lus:management_practices",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM management practices"
       }
@@ -54,36 +26,64 @@
       "skos:notation": "biodynamic"
     },
     {
-      "@id": "mgmt:biodynamic.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "mgmt:biodynamic"
-      }
-    },
-    {
-      "@id": "mgmt:biodynamic.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "mgmt:biodynamic"
-      }
-    },
-    {
       "@id": "mgmt:biodynamic.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "mgmt:biodynamic.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "mgmt:biodynamic.jsonld"
         },
         {
           "@id": "mgmt:biodynamic.rdf"
+        },
+        {
+          "@id": "mgmt:biodynamic.ttl"
         }
       ]
+    },
+    {
+      "@id": "mgmt:biodynamic.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "mgmt:biodynamic"
+      }
+    },
+    {
+      "@id": "mgmt:biodynamic.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "mgmt:biodynamic"
+      }
+    },
+    {
+      "@id": "mgmt:biodynamic.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "mgmt:biodynamic"
+      }
+    },
+    {
+      "@id": "mgmt:crop",
+      "skos:member": {
+        "@id": "mgmt:biodynamic"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crop"
+      }
+    },
+    {
+      "@id": "mgmt:pasture",
+      "skos:member": {
+        "@id": "mgmt:biodynamic"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Pasture"
+      }
     }
   ]
 }

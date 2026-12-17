@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -10,64 +10,114 @@
   },
   "@graph": [
     {
-      "@id": "lus:water_features.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "lus:water_features"
+      "@id": "lus:water_features",
+      "@type": "skos:ConceptScheme",
+      "dct:issued": {
+        "@type": "xsd:date",
+        "@value": "2026-07-09"
+      },
+      "dct:modified": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM water features"
+      },
+      "foaf:isPrimaryTopicOf": {
+        "@id": "lus:water_features.html"
       }
-    },
-    {
-      "@id": "wtr:swamp",
-      "@type": "skos:Concept",
-      "lu:colour": "#83B09E",
-      "skos:inScheme": {
-        "@id": "lus:water_features"
-      },
-      "skos:notation": "swamp"
-    },
-    {
-      "@id": "wtr:lagoon",
-      "@type": "skos:Concept",
-      "lu:colour": "#C3DFFF",
-      "skos:inScheme": {
-        "@id": "lus:water_features"
-      },
-      "skos:notation": "lagoon"
-    },
-    {
-      "@id": "wtr:marine",
-      "@type": "skos:Concept",
-      "lu:colour": "#C3DFFF",
-      "skos:inScheme": {
-        "@id": "lus:water_features"
-      },
-      "skos:notation": "marine"
-    },
-    {
-      "@id": "wtr:river",
-      "@type": "skos:Concept",
-      "lu:colour": "#C3DFFF",
-      "skos:inScheme": {
-        "@id": "lus:water_features"
-      },
-      "skos:notation": "river"
     },
     {
       "@id": "lus:water_features.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "lus:water_features.ttl"
-        },
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "lus:water_features.jsonld"
         },
         {
           "@id": "lus:water_features.rdf"
+        },
+        {
+          "@id": "lus:water_features.ttl"
         }
       ]
+    },
+    {
+      "@id": "lus:water_features.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "lus:water_features"
+      }
+    },
+    {
+      "@id": "lus:water_features.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "lus:water_features"
+      }
+    },
+    {
+      "@id": "lus:water_features.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "lus:water_features"
+      }
+    },
+    {
+      "@id": "wtr:canal",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "canal",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Distinguished from 'drain', which removes water from land."
+      }
+    },
+    {
+      "@id": "wtr:coastal_marine",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:marine"
+        },
+        {
+          "@id": "wtr:mud"
+        },
+        {
+          "@id": "wtr:reef"
+        },
+        {
+          "@id": "wtr:sand"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Coastal and marine"
+      }
+    },
+    {
+      "@id": "wtr:drain",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "drain"
     },
     {
       "@id": "wtr:ice",
@@ -79,13 +129,27 @@
       "skos:notation": "ice"
     },
     {
-      "@id": "wtr:sand",
-      "@type": "skos:Concept",
-      "lu:colour": "#FFFABA",
+      "@id": "wtr:ice_cover",
+      "@type": "skos:Collection",
       "skos:inScheme": {
         "@id": "lus:water_features"
       },
-      "skos:notation": "sand"
+      "skos:member": {
+        "@id": "wtr:ice"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ice"
+      }
+    },
+    {
+      "@id": "wtr:lagoon",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lagoon"
     },
     {
       "@id": "wtr:lake",
@@ -95,26 +159,337 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "lake",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."
+      },
       "skos:usageNote": {
         "@language": "en",
         "@value": "Matches any value prefixed with 'lake' (e.g. 'lake bed')."
       }
     },
     {
-      "@id": "wtr:mud",
+      "@id": "wtr:lake_aeolian",
       "@type": "skos:Concept",
-      "lu:colour": "#D9C49E",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand."
+      },
       "skos:inScheme": {
         "@id": "lus:water_features"
       },
-      "skos:notation": "mud"
+      "skos:notation": "lake aeolian",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class W."
+      }
     },
     {
-      "@id": "lus:water_features.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
+      "@id": "wtr:lake_barrier_bar",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment."
+      },
+      "skos:inScheme": {
         "@id": "lus:water_features"
+      },
+      "skos:notation": "lake barrier bar",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class B."
+      }
+    },
+    {
+      "@id": "wtr:lake_constructed",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial lake formed by excavation or embankment rather than by damming a watercourse."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake constructed",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class C."
+      }
+    },
+    {
+      "@id": "wtr:lake_dam",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake dam",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply."
+      }
+    },
+    {
+      "@id": "wtr:lake_glacial",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake glacial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class G."
+      }
+    },
+    {
+      "@id": "wtr:lake_landslide",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a landslide has dammed a valley."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake landslide",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class L."
+      }
+    },
+    {
+      "@id": "wtr:lake_mine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake occupying a disused mine or quarry pit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake mine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class M."
+      }
+    },
+    {
+      "@id": "wtr:lake_phytogenic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the growth of vegetation, such as a peat lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake phytogenic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class P."
+      }
+    },
+    {
+      "@id": "wtr:lake_riverine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by river processes, such as an oxbow or floodplain lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake riverine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class R."
+      }
+    },
+    {
+      "@id": "wtr:lake_solution",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the dissolution of soluble rock such as limestone (karst)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake solution",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class S."
+      }
+    },
+    {
+      "@id": "wtr:lake_tectonic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by earth movement, such as faulting or subsidence."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake tectonic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class T."
+      }
+    },
+    {
+      "@id": "wtr:lake_volcanic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake volcanic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class V."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake that forms part of a wetland."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WL."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland_complex",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake within a complex of wetlands."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland complex",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WC."
+      }
+    },
+    {
+      "@id": "wtr:lakes",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:lake"
+        },
+        {
+          "@id": "wtr:lake_aeolian"
+        },
+        {
+          "@id": "wtr:lake_barrier_bar"
+        },
+        {
+          "@id": "wtr:lake_constructed"
+        },
+        {
+          "@id": "wtr:lake_dam"
+        },
+        {
+          "@id": "wtr:lake_glacial"
+        },
+        {
+          "@id": "wtr:lake_landslide"
+        },
+        {
+          "@id": "wtr:lake_mine"
+        },
+        {
+          "@id": "wtr:lake_phytogenic"
+        },
+        {
+          "@id": "wtr:lake_riverine"
+        },
+        {
+          "@id": "wtr:lake_solution"
+        },
+        {
+          "@id": "wtr:lake_tectonic"
+        },
+        {
+          "@id": "wtr:lake_volcanic"
+        },
+        {
+          "@id": "wtr:lake_wetland"
+        },
+        {
+          "@id": "wtr:lake_wetland_complex"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
       }
     },
     {
@@ -127,21 +502,22 @@
       "skos:notation": "mangrove"
     },
     {
-      "@id": "wtr:drain",
+      "@id": "wtr:marine",
       "@type": "skos:Concept",
       "lu:colour": "#C3DFFF",
       "skos:inScheme": {
         "@id": "lus:water_features"
       },
-      "skos:notation": "drain"
+      "skos:notation": "marine"
     },
     {
-      "@id": "lus:water_features.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
+      "@id": "wtr:mud",
+      "@type": "skos:Concept",
+      "lu:colour": "#D9C49E",
+      "skos:inScheme": {
         "@id": "lus:water_features"
-      }
+      },
+      "skos:notation": "mud"
     },
     {
       "@id": "wtr:pond",
@@ -153,18 +529,22 @@
       "skos:notation": "pond"
     },
     {
-      "@id": "lus:water_features",
-      "@type": "skos:ConceptScheme",
-      "dcterms:issued": {
-        "@type": "xsd:date",
-        "@value": "2026-07-09"
+      "@id": "wtr:ponds_lagoons",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
       },
-      "dcterms:title": {
+      "skos:member": [
+        {
+          "@id": "wtr:lagoon"
+        },
+        {
+          "@id": "wtr:pond"
+        }
+      ],
+      "skos:prefLabel": {
         "@language": "en",
-        "@value": "NZLUM water features"
-      },
-      "foaf:isPrimaryTopicOf": {
-        "@id": "lus:water_features.html"
+        "@value": "Ponds and lagoons"
       }
     },
     {
@@ -175,6 +555,74 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "reef"
+    },
+    {
+      "@id": "wtr:river",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "river"
+    },
+    {
+      "@id": "wtr:rivers_canals_drains",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:canal"
+        },
+        {
+          "@id": "wtr:drain"
+        },
+        {
+          "@id": "wtr:river"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rivers, canals and drains"
+      }
+    },
+    {
+      "@id": "wtr:sand",
+      "@type": "skos:Concept",
+      "lu:colour": "#FFFABA",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "sand"
+    },
+    {
+      "@id": "wtr:swamp",
+      "@type": "skos:Concept",
+      "lu:colour": "#83B09E",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "swamp"
+    },
+    {
+      "@id": "wtr:wetlands",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:mangrove"
+        },
+        {
+          "@id": "wtr:swamp"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wetlands"
+      }
     }
   ]
 }

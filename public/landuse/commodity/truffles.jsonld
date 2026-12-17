@@ -1,20 +1,12 @@
 {
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
-    {
-      "@id": "com:truffles.ttl",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
-      "foaf:primaryTopic": {
-        "@id": "com:truffles"
-      }
-    },
     {
       "@id": "com:truffles",
       "@type": "skos:Concept",
@@ -27,6 +19,46 @@
       "skos:notation": "truffles"
     },
     {
+      "@id": "com:truffles.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:truffles.jsonld"
+        },
+        {
+          "@id": "com:truffles.rdf"
+        },
+        {
+          "@id": "com:truffles.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "com:truffles.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "com:truffles"
+      }
+    },
+    {
+      "@id": "com:truffles.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "com:truffles"
+      }
+    },
+    {
+      "@id": "com:truffles.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:truffles"
+      }
+    },
+    {
       "@id": "com:vegetables_and_herbs",
       "skos:member": {
         "@id": "com:truffles"
@@ -37,42 +69,10 @@
       }
     },
     {
-      "@id": "com:truffles.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:truffles.ttl"
-        },
-        {
-          "@id": "com:truffles.jsonld"
-        },
-        {
-          "@id": "com:truffles.rdf"
-        }
-      ]
-    },
-    {
       "@id": "lus:commodities",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
-      }
-    },
-    {
-      "@id": "com:truffles.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:truffles"
-      }
-    },
-    {
-      "@id": "com:truffles.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
-        "@id": "com:truffles"
       }
     }
   ]

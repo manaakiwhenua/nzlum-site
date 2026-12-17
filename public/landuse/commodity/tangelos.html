@@ -11,42 +11,20 @@
 <script type="application/ld+json">{
   "@context": {
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "skos": "http://www.w3.org/2004/02/skos/core#"
   },
   "@graph": [
     {
-      "@id": "com:tangelos.html",
-      "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
-        {
-          "@id": "com:tangelos.ttl"
-        },
-        {
-          "@id": "com:tangelos.jsonld"
-        },
-        {
-          "@id": "com:tangelos.rdf"
-        }
-      ]
-    },
-    {
-      "@id": "com:tangelos.jsonld",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
-      "foaf:primaryTopic": {
+      "@id": "com:fruit",
+      "skos:member": {
         "@id": "com:tangelos"
-      }
-    },
-    {
-      "@id": "com:tangelos.rdf",
-      "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
-      "foaf:primaryTopic": {
-        "@id": "com:tangelos"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fruit"
       }
     },
     {
@@ -61,28 +39,50 @@
       "skos:notation": "tangelos"
     },
     {
-      "@id": "lus:commodities",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "NZLUM commodities"
-      }
+      "@id": "com:tangelos.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "com:tangelos.jsonld"
+        },
+        {
+          "@id": "com:tangelos.rdf"
+        },
+        {
+          "@id": "com:tangelos.ttl"
+        }
+      ]
     },
     {
-      "@id": "com:tangelos.ttl",
+      "@id": "com:tangelos.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "com:tangelos"
       }
     },
     {
-      "@id": "com:fruit",
-      "skos:member": {
+      "@id": "com:tangelos.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
         "@id": "com:tangelos"
-      },
-      "skos:prefLabel": {
+      }
+    },
+    {
+      "@id": "com:tangelos.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "com:tangelos"
+      }
+    },
+    {
+      "@id": "lus:commodities",
+      "dct:title": {
         "@language": "en",
-        "@value": "Fruit"
+        "@value": "NZLUM commodities"
       }
     }
   ]
