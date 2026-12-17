@@ -89,6 +89,25 @@ export default defineConfig({
           ],
         },
         {
+          label: 'Classification (v0.5 draft)',
+          collapsed: true,
+          items: [
+            'classification/v0-5/system',
+            'classification/v0-5/structure',
+            'classification/v0-5/scale',
+            'classification/v0-5/format',
+            'classification/v0-5/tenure',
+            'classification/v0-5/permissions',
+            {
+              label: 'Classes',
+              collapsed: false,
+              items: [
+                { autogenerate: {directory: 'classification/v0-5/classes', collapsed: true} },
+              ],
+            }
+          ],
+        },
+        {
           label: 'About us',
           items: [
             {
