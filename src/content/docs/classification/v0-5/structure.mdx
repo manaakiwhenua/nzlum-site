@@ -30,7 +30,7 @@ This section specifies the proposed data structure for the attribution of land-u
 | title_issued | string (date range) | `[1997-07-04,2018-09-10]` | Earliest to latest issue date of the freehold titles holding the land, in interval notation |
 | parcel_plan_date | date | `1997-03-12` | Date of the survey plan that created the unit's parcel |
 | water | string | `lake` | Water type (`null` for non-water) |
-| zone | string | `Large format retail zone` | District plan zone; terminology to be taken from the Zone Framework Standard (National Planning Standards, 2019) |
+| zone | (sorted set of) string | `general residential` | District plan zone(s), from the [zones](/classification/v0-5/zones/) term list (Zone Framework Standard, National Planning Standards 2019, updated February 2022). See [Zones](/classification/v0-5/zones/) for how zones are recorded |
 | permeability | string | `sealed` | Permeability type (`sealed` or `unsealed`) |
 | confidence | integer | `3` | Confidence 1-4, a qualitative assessment relating to the overall operator confidence in the assigned classification |
 | luc_date | date | `2024-05-26` | Date of land use classification, "last modified" |

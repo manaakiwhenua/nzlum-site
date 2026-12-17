@@ -98,6 +98,7 @@ export default defineConfig({
             'classification/v0-5/format',
             'classification/v0-5/tenure',
             'classification/v0-5/permissions',
+            'classification/v0-5/zones',
             {
               label: 'Classes',
               collapsed: false,
